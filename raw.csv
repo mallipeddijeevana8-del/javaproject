@@ -1,0 +1,5 @@
+id,name,age,email,dob
+1,Alice,22,alice@gmail.com,12-05-2002
+2,Bob,,bob@gmail,05-11-2001
+3,,19,charlie@yahoo.com,31-13-2003
+4, David ,45,david@gmail.com,01-01-1980

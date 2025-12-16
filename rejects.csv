@@ -1,0 +1,3 @@
+id,name,age,email,dob,reason
+2,Bob,,bob@gmail,05-11-2001,age:REQUIRED
+3,,19,charlie@yahoo.com,31-13-2003,name:REQUIRED|dob:DATE
